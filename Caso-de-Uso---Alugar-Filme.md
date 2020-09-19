@@ -1,0 +1,1 @@
+![Caso de Uso - Alugar Filme](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/luandamato-patch-1/CasoDeUso_ALugarFilme.PNG)
