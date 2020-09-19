@@ -19,7 +19,7 @@ Assista a seus filmes favoritos onde e com quem quiser na CineHome, você també
 
 ## ☄️ Autores
 
-👨‍💻 **Thiago Souza  -  <thiagosouza1421@hotmail.com>**
+👨‍💻 **Thiago Souza  - 41819810 - <thiagosouza1421@hotmail.com>**
 
 <img src="https://i.imgur.com/A2dYM65.jpg " width="180px" height="180px">
 
@@ -27,7 +27,7 @@ Assista a seus filmes favoritos onde e com quem quiser na CineHome, você també
 > estudante de ciências da computação e física,
 > Imaginar; Criar; Executar.
 
-👨‍💻 **Jorge Luiz - <jluizgomes@gmail.com>**
+👨‍💻 **Jorge Luiz - 41823648 - <jluizgomes@gmail.com>**
 
 <img src="https://i.imgur.com/PHWwdtQ.jpg " width="180px" height="180px">
 
@@ -35,7 +35,7 @@ Assista a seus filmes favoritos onde e com quem quiser na CineHome, você també
 > estudante de Ciências da Computação voltado para AI,
 > entusiasta de tecnologia e aprendiz de musico nas horas vagas.
 
-👨‍💻 **Luan Damato - <Luandamato@gmail.com>**
+👨‍💻 **Luan Damato - 31817051 - <Luandamato@gmail.com>**
 
 <img src="https://i.imgur.com/mnedJAQ.jpg " width="180px" height="180px">
 
