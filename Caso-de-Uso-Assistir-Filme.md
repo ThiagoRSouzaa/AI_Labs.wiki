@@ -1,1 +1,1 @@
-https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/CasoDeUso_AssistirFilme.png?raw=true
+![](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/CasoDeUso_AssistirFilme.png?raw=true)
