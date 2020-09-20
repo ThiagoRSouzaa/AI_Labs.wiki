@@ -1,0 +1,1 @@
+![](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/CasoDeUso_CompartilharFilme.png?raw=true)
