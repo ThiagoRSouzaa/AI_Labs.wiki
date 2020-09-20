@@ -1,0 +1,1 @@
+![Caso de Uso - Assistir Filme](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/CasoDeUso_ALugarFilme.PNG?raw=true)
