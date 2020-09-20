@@ -1,1 +1,1 @@
-![](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/CasoDeUso_CompartilharFilme.png?raw=true)
+![](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/CasoDeUso_Compartilhar_Filme.png?raw=true)
