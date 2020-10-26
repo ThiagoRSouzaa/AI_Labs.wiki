@@ -1,11 +1,11 @@
 ## Catalogo_filmes_alugar
 
-![](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/prototipo_catalogo_alugar.PNG)
+![](https://raw.githubusercontent.com/ThiagoSouzaBRA/AI_Labs/master/prototipo_catalogo_alugar.png)
 
 
 ## Assistir_Filme
 
-![](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/prototipo_assistir.PNG)
+![](https://raw.githubusercontent.com/ThiagoSouzaBRA/AI_Labs/master/prototipo_assistir.png)
 
 ## Compartilhar_Filme
 
