@@ -1,1 +1,1 @@
-.
+![](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/disgramaSequenciaAssistirFilme.PNG)
