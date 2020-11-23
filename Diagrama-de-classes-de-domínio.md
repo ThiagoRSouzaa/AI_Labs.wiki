@@ -1,4 +1,4 @@
-![](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/Diagrama_De_Classes.PNG)
+![](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/Diagrama_de_classes_de_dominio.png)
 
 # Dicionário:
 
