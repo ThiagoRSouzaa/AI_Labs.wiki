@@ -4,4 +4,4 @@
 
 ![](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/disgramaSequenciaAssistirFilme.PNG)
 
-![](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/diagramaSequenciaCompartilharFilme.PNG)
+![](https://github.com/ThiagoSouzaBRA/AI_Labs/blob/master/diagramaSequenciaCompartilharFilmeAtualizado.PNG)
